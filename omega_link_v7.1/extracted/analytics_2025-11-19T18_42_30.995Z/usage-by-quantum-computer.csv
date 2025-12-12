@@ -1,0 +1,3 @@
+"Quantum computer","QPU time (minutes)","Job workloads","Session workloads","Batch workloads","Avg job workload time (minutes)","Avg session workload time (minutes)","Avg batch workload time (minutes)","Queue time (minutes)","Avg queue time (minutes)"
+"ibm_fez","4.683333333333334","92","0","1","0.050543478260869565","0","0.03333333333333333","598.0517824333334","6.430664327240144"
+"ibm_torino","5.583333333333333","61","0","0","0.09153005464480873","0","0","1.2673918166666664","0.020776915027322405"

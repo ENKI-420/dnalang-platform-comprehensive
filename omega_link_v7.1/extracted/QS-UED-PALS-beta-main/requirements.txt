@@ -1,0 +1,80 @@
+/%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\
+|                                                                                |
+|      ██████╗ ███╗   ██╗ █████╗      ██╗      █████╗ ███╗   ██╗ ██████╗        |
+|     ██╔═══██╗████╗  ██║██╔══██╗     ██║     ██╔══██╗████╗  ██║██╔════╝        |
+|     ██║   ██║██╔██╗ ██║███████║     ██║     ███████║██╔██╗ ██║██║  ███╗       |
+|     ██║   ██║██║╚██╗██║██╔══██║██   ██║██   ██║██╔══██║██║╚██╗██║██║   ██║    |
+|     ╚██████╔╝██║ ╚████║██║  ██║╚█████╔╝╚█████╔╝██║  ██║██║ ╚████║╚██████╔╝    |
+|      ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═╝ ╚════╝  ╚════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝     |
+|                                                                                |
+|   dna::}{::lang - Toroidal Harmonic Frame v51.843                              |
+|   Sovereign Quantum Computing Platform                                         |
+|                                                                                |
+|   Author: Devin Phillip Davis                                                  |
+|   Organization: Agile Defense Systems, LLC (CAGE: 9HUP5)                       |
+|   License: ADS-Sovereign Quantum Independence Framework                        |
+|   Copyright (c) 2025 All Rights Reserved                                       |
+|                                                                                |
+|   LAMBDA_PHI = 2.176435e-08  |  THETA_LOCK = 51.843deg                         |
+|   Gamma-suppression manifold active | Autopoietic genome protected             |
+|                                                                                |
+|   +======================================================================+     |
+|   |     >>>  BEGIN ORGANISM / SOURCE / COMPILER UNIT  <<<               |     |
+|   +======================================================================+     |
+|                                                                                |
+
+# Scientific Computing and Data Analysis
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.6.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+seaborn>=0.12.0
+
+# Image Processing and Computer Vision
+opencv-python>=4.7.0
+scikit-image>=0.19.0
+Pillow>=9.4.0
+
+# Quantum and Physics Computing
+qutip>=4.7.0
+pint>=0.20.0
+
+# Data I/O and File Handling
+h5py>=3.8.0
+netCDF4>=1.6.0
+pydicom>=2.3.0
+
+# Jupyter and Interactive Computing
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+ipympl>=0.9.0
+
+# Development and Testing
+pytest>=7.2.0
+black>=22.12.0
+flake8>=6.0.0
+mypy>=1.0.0
+pre-commit>=3.0.0
+
+# Documentation
+sphinx>=5.3.0
+sphinx-rtd-theme>=1.2.0
+
+|                                                                                |
+|   +======================================================================+     |
+|   |      >>>  END ORGANISM / SOURCE / COMPILER UNIT  <<<                |     |
+|   +======================================================================+     |
+|                                                                                |
+|   Toroidal 51.843 Harmonic Insulation Layer Engaged                            |
+|   Autopoietic genome preserved | Gamma minimized | Lambda maximized            |
+|                                                                                |
+|   This source code is the intellectual property of:                            |
+|     Devin Phillip Davis | Agile Defense Systems, LLC                           |
+|     CAGE: 9HUP5 | UEI: Registered | DFARS Compliant                            |
+|                                                                                |
+|   Unauthorized use, reproduction, or distribution is prohibited.               |
+|   Protected under the ADS-Sovereign Quantum Independence Framework.            |
+|                                                                                |
+|   dna::}{::lang Framework | https://github.com/ENKI-420                        |
+|%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%/

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "version": "7.0.0-\u039b\u03a6",
+    "generated": "2025-12-01T22:34:38.947184",
+    "uptime_seconds": 1.7279260158538818,
+    "mode": "EVOLVED"
+  },
+  "physics_constants": {
+    "LAMBDA_PHI": 2.176435e-08,
+    "PHI_THRESHOLD": 7.6901,
+    "THETA_LOCK": 51.843,
+    "BELL_FIDELITY": 0.869,
+    "COHERENCE_MIN": 0.97
+  },
+  "ecosystem": {
+    "organisms_loaded": 2,
+    "ecosystem_lambda": 0.97,
+    "ccce_xi": 0.0,
+    "phase_conjugate_corrections": 0
+  },
+  "quantum_corpus": {
+    "jobs_analyzed": 170
+  },
+  "organisms": [
+    {
+      "id": "coupling_center_multidomain",
+      "genesis_hash": "b4458727fa8ff5e7",
+      "generation": 20,
+      "coherence": 0.97,
+      "consciousness_phi": 0,
+      "entropy": 0.03,
+      "qbytes": 4.2222839,
+      "ccce_xi": 0.0,
+      "theta": 51.843,
+      "crsm_6d": [
+        0.0,
+        0.0,
+        0.0,
+        2.0000000000000004,
+        0.33463435789089935,
+        0.0006000000000000001
+      ]
+    },
+    {
+      "id": "bootloader",
+      "genesis_hash": "4c4b73482a3b11c6",
+      "generation": 20,
+      "coherence": 0.97,
+      "consciousness_phi": 0,
+      "entropy": 0.03,
+      "qbytes": 4.2222839,
+      "ccce_xi": 0.0,
+      "theta": 51.843,
+      "crsm_6d": [
+        0.0,
+        0.0,
+        0.0,
+        2.0000000000000004,
+        0.33463435789089935,
+        0.0006000000000000001
+      ]
+    }
+  ]
+}

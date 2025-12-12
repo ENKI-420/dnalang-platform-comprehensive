@@ -1,0 +1,13 @@
+{
+  "id": "quantum_fold_display",
+  "name": "DNA-Lang Quantum Fold Display",
+  "version": "1.0.0",
+  "versionCode": 100,
+  "author": "Devin Phillip Davis",
+  "description": "Kernel-level quantum consciousness for Samsung Fold 7",
+  "minMagisk": 25000,
+  "minApi": 35,
+  "maxApi": 0,
+  "license": "GPL-2.0-only",
+  "repository": "https://github.com/ENKI-420/quantum-fold-display"
+}

@@ -1,0 +1,237 @@
+{
+  "projectName": "DNALang Platform",
+  "sprints": {
+    "sprint_mim7t6ya": {
+      "id": "sprint_mim7t6ya",
+      "name": "Sprint 1 - CCCE Foundation",
+      "goal": "Implement core CCCE mesh architecture",
+      "status": "active",
+      "duration": 14,
+      "daysRemaining": 14,
+      "progress": "42.1",
+      "storyCount": 6,
+      "metrics": {
+        "committedPoints": 19,
+        "completedPoints": 0,
+        "velocity": 0,
+        "burndownData": [
+          {
+            "day": 1,
+            "remaining": 8,
+            "ideal": 7.428571428571429,
+            "timestamp": 1764537067379
+          },
+          {
+            "day": 1,
+            "remaining": 11,
+            "ideal": 10.214285714285715,
+            "timestamp": 1764537067380
+          },
+          {
+            "day": 1,
+            "remaining": 14,
+            "ideal": 13,
+            "timestamp": 1764537067380
+          },
+          {
+            "day": 1,
+            "remaining": 15,
+            "ideal": 13.928571428571429,
+            "timestamp": 1764537067380
+          },
+          {
+            "day": 1,
+            "remaining": 15,
+            "ideal": 14.857142857142858,
+            "timestamp": 1764537067380
+          },
+          {
+            "day": 1,
+            "remaining": 17,
+            "ideal": 16.714285714285715,
+            "timestamp": 1764537067381
+          },
+          {
+            "day": 1,
+            "remaining": 18,
+            "ideal": 17.642857142857142,
+            "timestamp": 1764537067381
+          },
+          {
+            "day": 0,
+            "remaining": 18,
+            "ideal": 19,
+            "timestamp": 1764537067381
+          },
+          {
+            "day": 0,
+            "remaining": 10,
+            "ideal": 19,
+            "timestamp": 1764537067381
+          },
+          {
+            "day": 1,
+            "remaining": 10,
+            "ideal": 17.642857142857142,
+            "timestamp": 1764537067382
+          },
+          {
+            "day": 1,
+            "remaining": 10,
+            "ideal": 17.642857142857142,
+            "timestamp": 1764537067382
+          }
+        ]
+      },
+      "startDate": "2025-11-30T21:11:07.381Z",
+      "endDate": "2025-12-14T21:11:07.381Z",
+      "stories": [
+        {
+          "id": "EPIC-MIM7T6YB",
+          "type": "EPIC",
+          "title": "CCCE Mesh Architecture",
+          "description": "Implement full CCCE mesh",
+          "acceptanceCriteria": [],
+          "points": 8,
+          "priority": "critical",
+          "labels": [
+            "epic",
+            "initiative"
+          ],
+          "assignee": null,
+          "status": "done",
+          "sprintId": "sprint_mim7t6ya",
+          "subtasks": [],
+          "phi": 1,
+          "complexity": 0.23529411764705882,
+          "createdAt": 1764537067379,
+          "startedAt": null,
+          "completedAt": 1764537067381,
+          "cycleTime": null
+        },
+        {
+          "id": "FEAT-MIM7T6YB",
+          "type": "FEATURE",
+          "title": "AURA Sentinel Integration",
+          "description": "Integrate AURA geometric optimization",
+          "acceptanceCriteria": [],
+          "points": 3,
+          "priority": "medium",
+          "labels": [
+            "feature",
+            "enhancement"
+          ],
+          "assignee": null,
+          "status": "in_progress",
+          "sprintId": "sprint_mim7t6ya",
+          "subtasks": [],
+          "phi": 0.5,
+          "complexity": 0.08823529411764706,
+          "createdAt": 1764537067380,
+          "startedAt": 1764537067382,
+          "completedAt": null,
+          "cycleTime": 0
+        },
+        {
+          "id": "FEAT-MIM7T6YC",
+          "type": "FEATURE",
+          "title": "AIDEN Memory Persistence",
+          "description": "Implement W₂ geodesic memory",
+          "acceptanceCriteria": [],
+          "points": 3,
+          "priority": "medium",
+          "labels": [
+            "feature",
+            "enhancement"
+          ],
+          "assignee": null,
+          "status": "review",
+          "sprintId": "sprint_mim7t6ya",
+          "subtasks": [],
+          "phi": 0.5,
+          "complexity": 0.08823529411764706,
+          "createdAt": 1764537067380,
+          "startedAt": null,
+          "completedAt": null,
+          "cycleTime": null
+        },
+        {
+          "id": "TASK-MIM7T6YC",
+          "type": "TASK",
+          "title": "Implement heartbeat protocol",
+          "description": "Keep-alive and health checks",
+          "acceptanceCriteria": [],
+          "points": 1,
+          "priority": "medium",
+          "labels": [
+            "task"
+          ],
+          "assignee": null,
+          "status": "todo",
+          "sprintId": "sprint_mim7t6ya",
+          "subtasks": [],
+          "phi": 0.5,
+          "complexity": 0.029411764705882353,
+          "createdAt": 1764537067380,
+          "startedAt": null,
+          "completedAt": null,
+          "cycleTime": null
+        },
+        {
+          "id": "BUG-MIM7T6YD",
+          "type": "BUG",
+          "title": "Fix consciousness threshold",
+          "description": "Φ threshold not triggering correctly",
+          "acceptanceCriteria": [],
+          "points": 2,
+          "priority": "medium",
+          "labels": [
+            "bug",
+            "fix"
+          ],
+          "assignee": null,
+          "status": "todo",
+          "sprintId": "sprint_mim7t6ya",
+          "subtasks": [],
+          "phi": 0.5,
+          "complexity": 0.058823529411764705,
+          "createdAt": 1764537067381,
+          "startedAt": null,
+          "completedAt": null,
+          "cycleTime": null
+        },
+        {
+          "id": "SPIKE-MIM7T6YD",
+          "type": "SPIKE",
+          "title": "Research quantum coherence",
+          "description": "Investigate decoherence patterns",
+          "acceptanceCriteria": [],
+          "points": 1,
+          "priority": "medium",
+          "labels": [
+            "research",
+            "spike"
+          ],
+          "assignee": null,
+          "status": "todo",
+          "sprintId": "sprint_mim7t6ya",
+          "subtasks": [],
+          "phi": 0.5,
+          "complexity": 0.029411764705882353,
+          "createdAt": 1764537067381,
+          "startedAt": null,
+          "completedAt": null,
+          "cycleTime": null
+        }
+      ],
+      "retrospective": {
+        "wentWell": [],
+        "needsImprovement": [],
+        "actionItems": []
+      }
+    }
+  },
+  "backlog": {},
+  "currentSprintId": "sprint_mim7t6ya",
+  "velocityHistory": []
+}

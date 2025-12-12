@@ -1,0 +1,12 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.env
+.env.local
+*.log
+.DS_Store
+.vercel/
+*.zip
+extracted_zips/
+hf_model/

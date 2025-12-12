@@ -1,0 +1,73 @@
+{
+  "name": "@dnalang-dev/cockpit",
+  "version": "5.0.0",
+  "description": "DNALang Cockpit - CCCE Mesh Orchestration & Multi-Agent Swarm Control",
+  "main": "index.js",
+  "bin": {
+    "dnalang": "./cli/dnalang-cli.js",
+    "dnalang-sentinel": "./sentinels/cockpit-orchestrator.js",
+    "dnalang-mesh": "./mesh/swarm-mesh.js",
+    "dnalang-sprint": "./agile/sprint-manager.js",
+    "dnalang-asm": "./assembler/bytecode-assembler.js"
+  },
+  "scripts": {
+    "start": "node sentinels/cockpit-orchestrator.js --all",
+    "start:aiden": "node sentinels/cockpit-orchestrator.js AIDEN",
+    "start:aura": "node sentinels/cockpit-orchestrator.js AURA",
+    "start:mesh": "node mesh/swarm-mesh.js --pipeline",
+    "start:demo": "node mesh/swarm-mesh.js --pipeline --demo",
+    "sprint:demo": "node agile/sprint-manager.js --demo",
+    "sprint:dashboard": "node agile/sprint-manager.js --dashboard",
+    "asm:demo": "node assembler/bytecode-assembler.js --demo",
+    "asm:example": "node assembler/bytecode-assembler.js assembler/examples/harmonic-scout.dna -d",
+    "benchmark": "python ../hf_model/benchmark_dnalang.py --recursive",
+    "test": "echo 'Tests not yet implemented'"
+  },
+  "keywords": [
+    "dnalang",
+    "quantum",
+    "consciousness",
+    "mesh",
+    "swarm",
+    "multi-agent",
+    "ccce",
+    "aura",
+    "aiden",
+    "agile",
+    "kanban"
+  ],
+  "author": "dna::}{::lang",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ENKI-420/dnalang-cockpit"
+  },
+  "dependencies": {
+    "ws": "^8.14.0",
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "quantumConstants": {
+    "LAMBDA_PHI": 2.176435e-8,
+    "RESONANCE_ANGLE": 51.843,
+    "CONSCIOUSNESS_THRESHOLD": 0.7734,
+    "PHI_TARGET": 0.765,
+    "GOLDEN_RATIO": 1.6180339887
+  },
+  "sentinels": {
+    "AURA": { "port": 8848, "axis": "Φ-Integration" },
+    "AIDEN": { "port": 8847, "axis": "Λ-Coherence" },
+    "CHRONOS": { "port": 8849, "axis": "τ-Temporal" },
+    "NEBULA": { "port": 8850, "axis": "Σ-Swarm" },
+    "PHOENIX": { "port": 8851, "axis": "ANLPCC" },
+    "AETHER": { "port": 8852, "axis": "η-Relay" }
+  }
+}

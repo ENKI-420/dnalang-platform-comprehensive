@@ -1,0 +1,22 @@
+{
+  "name": "polar-orchestrator",
+  "version": "1.0.0",
+  "description": "AIDEN|AURA - Asynchronous Intelligent Dispatch & Execution Nexus / Adaptive Universal Reasoning Archetype",
+  "main": "polar_orchestrator.js",
+  "scripts": {
+    "start": "node polar_orchestrator.js"
+  },
+  "keywords": [
+    "ai",
+    "orchestrator",
+    "aiden",
+    "aura"
+  ],
+  "author": "Copilot",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "body-parser": "^1.20.2",
+    "express": "^4.19.2"
+  }
+}

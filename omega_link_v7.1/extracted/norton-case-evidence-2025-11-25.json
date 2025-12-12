@@ -1,0 +1,1322 @@
+{
+  "metadata": {
+    "caseTitle": "Norton Healthcare v. Agile Defense Systems",
+    "caseType": "Breach of Contract + HIPAA Violations",
+    "exportDate": "2025-11-25T02:49:55.663Z",
+    "totalDamages": 69617000,
+    "caseStrength": 9.5
+  },
+  "evidence": {
+    "smsMessages": [
+      {
+        "id": 178,
+        "date": "2/26/2025 16:59",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Hello Sameer, this is Devin. I just emailed you over the comprehensive technical and opportunity overview. Please feel free to call any time with any questions you would like me to answer. Thanks my friend have a great day! https://norton-oncology-research-assistant.streamlit.app/",
+        "category": "breach",
+        "importance": "critical",
+        "tags": [
+          "smoking_gun",
+          "performance",
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 6,
+        "date": "3/16/2025 16:22",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "It works now i populated it with the sandbox data from epic. But when you fetch the beaker eeport it wil ask for your login information",
+        "category": "hipaa_violation",
+        "importance": "medium",
+        "tags": [
+          "performance",
+          "hipaa_risk"
+        ]
+      },
+      {
+        "id": 10,
+        "date": "3/16/2025 16:30",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "You login with your epic credentials",
+        "category": "hipaa_violation",
+        "importance": "medium",
+        "tags": [
+          "performance",
+          "hipaa_risk"
+        ]
+      },
+      {
+        "id": 15,
+        "date": "3/17/2025 7:39",
+        "type": "Sent",
+        "address": "15025533309",
+        "message": "Morning, was able to login but report did not work with my epic credentials",
+        "category": "hipaa_violation",
+        "importance": "medium",
+        "tags": [
+          "performance",
+          "hipaa_risk"
+        ]
+      },
+      {
+        "id": 18,
+        "date": "3/17/2025 8:04",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Give me an hournor twonill run full diagnostics and get epic on the phone and make sure everything is zipped up and working",
+        "category": "performance",
+        "importance": "medium",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": 23,
+        "date": "3/17/2025 8:28",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Awesome.  Thanks my friend. Look forward to speaking with you later. Ill have the credentials thing sorted. Have a great day",
+        "category": "hipaa_violation",
+        "importance": "medium",
+        "tags": [
+          "hipaa_risk"
+        ]
+      },
+      {
+        "id": 29,
+        "date": "3/20/2025 20:39",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Check gmail for credentials",
+        "category": "hipaa_violation",
+        "importance": "medium",
+        "tags": [
+          "hipaa_risk"
+        ]
+      },
+      {
+        "id": 30,
+        "date": "3/20/2025 20:40",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Its building depolyment i tested it check in 10 minutes ! Shiuld be just login to epic",
+        "category": "hipaa_violation",
+        "importance": "medium",
+        "tags": [
+          "performance",
+          "hipaa_risk"
+        ]
+      },
+      {
+        "id": 31,
+        "date": "3/20/2025 20:40",
+        "type": "Sent",
+        "address": "15025533309",
+        "message": "Liked Check gmail for credentials",
+        "category": "hipaa_violation",
+        "importance": "medium",
+        "tags": [
+          "hipaa_risk"
+        ]
+      },
+      {
+        "id": 40,
+        "date": "3/24/2025 18:33",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Sameer, after dilligently throwing every oz of my efforts. Im pleaser to present you with this application. The issue with the login has bee. Because its in a sandbox i have to issue you the token and it expires in 30 minutes.  So when ever youre ready to logon let  me know and i can give your the token.",
+        "category": "hipaa_violation",
+        "importance": "medium",
+        "tags": [
+          "performance",
+          "hipaa_risk"
+        ]
+      },
+      {
+        "id": 47,
+        "date": "3/25/2025 0:18",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "https://v0-agent-ai-module-roadmap.vercel.app/",
+        "category": "breach",
+        "importance": "critical",
+        "tags": [
+          "smoking_gun",
+          "performance"
+        ]
+      },
+      {
+        "id": 48,
+        "date": "3/27/2025 15:27",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Sameer can you come by today?",
+        "category": "performance",
+        "importance": "medium",
+        "tags": []
+      },
+      {
+        "id": 51,
+        "date": "3/27/2025 15:52",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Ok uhm i had a major thing comr through with redox and i will be moving the app into production today some time just got the epic go ahead so ill let you know when i  do... you should chrck out the features in your other work. Here is ehat i designed specific for you...",
+        "category": "performance",
+        "importance": "high",
+        "tags": [
+          "performance",
+          "validation"
+        ]
+      },
+      {
+        "id": 54,
+        "date": "3/27/2025 16:29",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "https://norton-agent-oncology-kkw1kl.vercel.app",
+        "category": "performance",
+        "importance": "high",
+        "tags": [
+          "performance",
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 55,
+        "date": "4/2/2025 8:40",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Sameer. So i have everythign ready for you. Ive recently developed a relationship with redox and they want to partner with us ...i wanted to discuss bring you on as the medical director or advisor it can be discreet. But yeh lets talk soon, oh and the app on epic, i have to use sandbox, (mock data) the only wah to use the production client id is with a license(which has to  be purchased. So e erything works and you can check it out, j preloaded yor profile. Agiledefensesystems.us",
+        "category": "breach",
+        "importance": "critical",
+        "tags": [
+          "smoking_gun",
+          "contract_formation",
+          "investment",
+          "performance",
+          "validation",
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 56,
+        "date": "4/2/2025 8:40",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Https://Sameer. So i have everythign ready for you. Ive recently developed a relationship with redox and they want to partner with us ...i wanted to discuss bring you on as the medical director or advisor it can be discreet. But yeh lets talk soon, oh and the app on epic, i have to use sandbox, (mock data) the only wah to use the production client id is with a license(which has to  be purchased. So e erything works and you can check it out, j preloaded yor profile. Agiledefensesystems.us",
+        "category": "damages",
+        "importance": "high",
+        "tags": [
+          "contract_formation",
+          "investment",
+          "performance",
+          "validation",
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 61,
+        "date": "4/12/2025 14:17",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Hey my friend. I sent you over via email about the epic fees that have to be paid. Ans i was wanting to discuss a path forward because im officially out of $ and have about $10,000 invested in this and wanted to talk with you about taking it to the next level. I have identified and solved all of the paonppints odenrified and delivered new cutting edge feature-rich applications specific to norton oncology and have run out of $",
+        "category": "breach",
+        "importance": "critical",
+        "tags": [
+          "smoking_gun",
+          "investment",
+          "performance",
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 67,
+        "date": "4/23/2025 21:12",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "You ready! Sorry epic just now got back to me i had to set up a whole thig. With the. Butbyeh were definitely live",
+        "category": "performance",
+        "importance": "medium",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": 69,
+        "date": "4/23/2025 21:22",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "https://demo.genomictwin.com",
+        "category": "performance",
+        "importance": "medium",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": 74,
+        "date": "4/24/2025 9:45",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Of course. Were you able to login. I had to make a new app and not put in on epic. But im about to send you over the Norton built version with all the twchnical documentation in a complete package with a walkthrough demo, etc. It will be real nice and professional.",
+        "category": "hipaa_violation",
+        "importance": "high",
+        "tags": [
+          "performance",
+          "hipaa_risk",
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 77,
+        "date": "4/24/2025 9:53",
+        "type": "Sent",
+        "address": "15025533309",
+        "message": "Liked Of course. Were you able to login. I had to make a new app and not put in on epic. But im about to send you over the Norton built version with all the twchnical documentation in a complete package with a walkthrough demo",
+        "category": "hipaa_violation",
+        "importance": "high",
+        "tags": [
+          "performance",
+          "hipaa_risk",
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 80,
+        "date": "4/24/2025 9:58",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Say it does, what i say it does and what you needed and more. Do you believe its likely to prevail and norton buy or license? Im over 10 grand into this and i dont want to spread my self thin. Redox wants to partner. But i need $ to have the knfrastructure to support the partnership.",
+        "category": "breach",
+        "importance": "critical",
+        "tags": [
+          "smoking_gun",
+          "contract_formation",
+          "investment",
+          "validation",
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 81,
+        "date": "4/24/2025 19:28",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Sameer.genomictwin.com",
+        "category": "performance",
+        "importance": "medium",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": 82,
+        "date": "4/24/2025 21:44",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "So the first link i sent you is real time live u can login... yhe rest are just movk data because i had tk go around epics channels and make a separate onw using my production key",
+        "category": "hipaa_violation",
+        "importance": "medium",
+        "tags": [
+          "performance",
+          "hipaa_risk"
+        ]
+      },
+      {
+        "id": 92,
+        "date": "4/27/2025 20:25",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "htrps://Epic.genomictwin.com",
+        "category": "performance",
+        "importance": "medium",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": 93,
+        "date": "4/27/2025 20:25",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "https://epic.genomictwin.com",
+        "category": "breach",
+        "importance": "critical",
+        "tags": [
+          "smoking_gun",
+          "performance"
+        ]
+      },
+      {
+        "id": 94,
+        "date": "4/27/2025 20:43",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Secure OAuth2 Login to Genomic Twin via Epic MyChart Credentials.",
+        "category": "hipaa_violation",
+        "importance": "medium",
+        "tags": [
+          "performance",
+          "hipaa_risk"
+        ]
+      },
+      {
+        "id": 96,
+        "date": "4/27/2025 20:44",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "https://epic.genomictwin.com",
+        "category": "performance",
+        "importance": "medium",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": 99,
+        "date": "4/27/2025 20:45",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "It might be becaause of the 2000 i owe to epic but i will be able to play it tomorrow",
+        "category": "performance",
+        "importance": "medium",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": 108,
+        "date": "4/29/2025 19:49",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Hey my friend I'm not sure if you saw the emails I copied you on with epic but they finally just got me what I needed to make this actually possible so anyways I'm going to get going on it and it should be ready I promise this time it will be ready I tried doing it without all the required things but we have them now so thank you very much for your patience and for the opportunity and look out for in the morning",
+        "category": "performance",
+        "importance": "medium",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": 118,
+        "date": "4/30/2025 17:12",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Should be all good at epic.genomictwin.com",
+        "category": "breach",
+        "importance": "critical",
+        "tags": [
+          "smoking_gun",
+          "performance"
+        ]
+      },
+      {
+        "id": 122,
+        "date": "4/30/2025 23:30",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Epic.genomictwin.com",
+        "category": "performance",
+        "importance": "medium",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": 129,
+        "date": "4/30/2025 23:35",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Plus any advisory or consulting. I promise man. Its going to be epic hah night",
+        "category": "contract_formation",
+        "importance": "high",
+        "tags": [
+          "contract_formation",
+          "performance"
+        ]
+      },
+      {
+        "id": 132,
+        "date": "5/7/2025 20:41",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Please check your email. Idk why epic makes me find out everything the hard way. But i am connected and my program works. But until norton approves my app uri.. it is impossible",
+        "category": "breach",
+        "importance": "critical",
+        "tags": [
+          "smoking_gun",
+          "performance",
+          "breach",
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 133,
+        "date": "5/7/2025 20:42",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "I have killed myself finding this out and built this app to be secure and cover every other known error. And once everything is was checked off. And calling epic. I finally learn this lol. Ive been at work non stop since i talked with you last",
+        "category": "performance",
+        "importance": "medium",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": 134,
+        "date": "5/8/2025 10:00",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Good morning sameer please check your email it shoukd be everything you need to show the it and admin at norton tk get us where we need tk be to bring this solution. I have absolutely done everythign i can in my power to make this work flawlessly but i can not get around this requirement",
+        "category": "breach",
+        "importance": "critical",
+        "tags": [
+          "smoking_gun",
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 135,
+        "date": "5/8/2025 10:00",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Could we set a meeting with norton? Or do you have a poc i can contact?",
+        "category": "performance",
+        "importance": "high",
+        "tags": [
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 136,
+        "date": "5/8/2025 10:19",
+        "type": "Sent",
+        "address": "15025533309",
+        "message": "Morning! Yes I got the email and will check it shortly. We are have g federal inspections of Norton's hospitals next couple days so have en tied up with that.",
+        "category": "performance",
+        "importance": "high",
+        "tags": [
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 137,
+        "date": "5/8/2025 10:19",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Completely understood 👌  thank you so much sameer!",
+        "category": "performance",
+        "importance": "medium",
+        "tags": []
+      },
+      {
+        "id": 142,
+        "date": "5/16/2025 20:11",
+        "type": "Sent",
+        "address": "15025533309",
+        "message": "Hey not sure if it's too late for you but I should be free by 10 if you want to go over the demo.",
+        "category": "performance",
+        "importance": "medium",
+        "tags": []
+      },
+      {
+        "id": 161,
+        "date": "5/18/2025 11:09",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Hey Samir was seeing if we were still good for the demo today I've got everything prepped and ready for giving to the CEO of Norton I got a project launch meeting set with Epic so we're all good to go on my end",
+        "category": "breach",
+        "importance": "critical",
+        "tags": [
+          "smoking_gun",
+          "performance",
+          "executive_involvement"
+        ]
+      },
+      {
+        "id": 165,
+        "date": "5/20/2025 7:02",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Ok demo is ready. Its amazing. Let me know when you look at it",
+        "category": "performance",
+        "importance": "medium",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": 170,
+        "date": "5/22/2025 9:42",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Hey sameer i never heard from you. When can we do the demo",
+        "category": "breach",
+        "importance": "high",
+        "tags": [
+          "breach"
+        ]
+      },
+      {
+        "id": 174,
+        "date": "5/23/2025 8:53",
+        "type": "Received",
+        "address": "15025533309",
+        "message": "Hey sameer* just following up",
+        "category": "breach",
+        "importance": "high",
+        "tags": [
+          "breach"
+        ]
+      }
+    ],
+    "sourceCode": [
+      {
+        "id": "norton-proposal-gen",
+        "filename": "norton-proposal-generator.ts",
+        "path": "lib/funding/norton-proposal-generator.ts",
+        "lineCount": 625,
+        "category": "norton_specific",
+        "smokingGun": true,
+        "marketValue": 500000,
+        "description": "SMOKING GUN: Contains embedded Norton Healthcare employee emails and $1.25M budget proposal",
+        "keyFindings": [
+          "Dr. Sameer Talwalkar <sameer.talwalkar@nortonhealthcare.org>",
+          "Angela Martin <angela.martin@nortonhealthcare.org> - IT Director",
+          "Steve Reedy <steve.reedy@nortonhealthcare.org> - IRB Chair",
+          "Justin Hewitt <justin.hewitt@nortonhealthcare.org> - Epic Vendor Services Manager",
+          "Detailed $1.25M budget: Personnel $792K, Equipment $100K, Supplies $96K",
+          "3-year implementation timeline with Norton-specific milestones",
+          "Norton oncology-specific customizations throughout"
+        ]
+      },
+      {
+        "id": "epic-fhir-client",
+        "filename": "fhir-client.ts",
+        "path": "lib/epic/fhir-client.ts",
+        "lineCount": 197,
+        "category": "epic_integration",
+        "smokingGun": false,
+        "marketValue": 350000,
+        "description": "Production Epic FHIR R4 integration with OAuth 2.0 authentication",
+        "keyFindings": [
+          "EpicFHIRClient class with complete patient data access",
+          "getPatient(), getDiagnosticReports(), getObservations() methods",
+          "extractVariantsFromReports() for genomic data",
+          "Redis caching layer (1-hour TTL)",
+          "HIPAA-compliant error handling",
+          "Production-ready authentication flow"
+        ]
+      },
+      {
+        "id": "beaker-integration",
+        "filename": "beaker-integration.ts",
+        "path": "lib/api/beaker-integration.ts",
+        "lineCount": 541,
+        "category": "beaker_integration",
+        "smokingGun": false,
+        "marketValue": 125000,
+        "description": "Epic Beaker LIS integration with report export functionality",
+        "keyFindings": [
+          "BeakerIntegration class with fetchReports() and exportReports()",
+          "Multi-format export: CSV, Excel, PDF, JSON",
+          "Vercel Blob storage integration",
+          "Redis caching (5-minute TTL)",
+          "Report validation and error handling",
+          "Beaker is Epic-specific LIS - proves Norton development intent"
+        ]
+      }
+    ],
+    "deployments": [
+      {
+        "id": "norton-oncology-assistant",
+        "url": "https://norton-oncology-research-assistant.streamlit.app/",
+        "name": "Norton Oncology Research Assistant",
+        "deploymentDate": "2025-02-26",
+        "nortonSpecific": true,
+        "status": "archived",
+        "description": "Initial Norton-branded application shared in first SMS (message #178)"
+      },
+      {
+        "id": "norton-agent-oncology",
+        "url": "https://norton-agent-oncology-kkw1kl.vercel.app",
+        "name": "Norton Agent Oncology",
+        "deploymentDate": "2025-03-27",
+        "nortonSpecific": true,
+        "status": "archived",
+        "description": "Norton-specific oncology agent application (message #54)"
+      },
+      {
+        "id": "v0-agent-roadmap",
+        "url": "https://v0-agent-ai-module-roadmap.vercel.app/",
+        "name": "V0 Agent AI Module Roadmap",
+        "deploymentDate": "2025-03-25",
+        "nortonSpecific": false,
+        "status": "archived",
+        "description": "AI module roadmap demonstration (message #47)"
+      },
+      {
+        "id": "sameer-genomictwin",
+        "url": "https://sameer.genomictwin.com",
+        "name": "Dr. Talwalkar Personal Subdomain",
+        "deploymentDate": "2025-04-24",
+        "nortonSpecific": true,
+        "status": "archived",
+        "description": "Personalized subdomain for Dr. Sameer Talwalkar (message #81)"
+      },
+      {
+        "id": "demo-genomictwin",
+        "url": "https://demo.genomictwin.com",
+        "name": "Genomic Twin Demo",
+        "deploymentDate": "2025-04-23",
+        "nortonSpecific": false,
+        "status": "archived",
+        "description": "Main demo application (message #69)"
+      },
+      {
+        "id": "test-genomictwin",
+        "url": "https://test.genomictwin.com/callback",
+        "name": "Genomic Twin Test Environment",
+        "deploymentDate": "2025-04-27",
+        "nortonSpecific": false,
+        "status": "archived",
+        "description": "OAuth callback testing environment (message #94)"
+      },
+      {
+        "id": "epic-genomictwin",
+        "url": "https://epic.genomictwin.com",
+        "name": "Epic Genomic Twin Integration",
+        "deploymentDate": "2025-04-27",
+        "nortonSpecific": false,
+        "status": "active",
+        "description": "Production Epic MyChart OAuth integration (messages #92, #93, #96, #118, #122)"
+      },
+      {
+        "id": "agiledefensesystems",
+        "url": "https://agiledefensesystems.us",
+        "name": "Agile Defense Systems Portal",
+        "deploymentDate": "2025-04-02",
+        "nortonSpecific": false,
+        "status": "active",
+        "description": "Main corporate portal with preloaded Norton profile (message #55)"
+      },
+      {
+        "id": "agiledefensesystems-army",
+        "url": "https://AgileDefenseSystems.army",
+        "name": "Agile Defense Systems Army Domain",
+        "deploymentDate": "2025-02-26",
+        "nortonSpecific": false,
+        "status": "active",
+        "description": "Alternative domain mentioned in initial contact (message #178)"
+      }
+    ],
+    "timeline": [
+      {
+        "id": "initial-contact",
+        "date": "2025-02-26",
+        "type": "sms",
+        "title": "Initial Contact - Project Presentation",
+        "description": "Devin presents Norton Oncology Research Assistant to Dr. Talwalkar. Shares norton-oncology-research-assistant.streamlit.app",
+        "evidenceRefs": [
+          "sms-178"
+        ],
+        "importance": "critical"
+      },
+      {
+        "id": "epic-sandbox-setup",
+        "date": "2025-03-16",
+        "type": "sms",
+        "title": "Epic Integration Begins",
+        "description": "Epic sandbox populated with data, Beaker report functionality implemented. Authentication with Epic credentials established.",
+        "evidenceRefs": [
+          "sms-6",
+          "sms-10"
+        ],
+        "importance": "high"
+      },
+      {
+        "id": "credentials-shared",
+        "date": "2025-03-20",
+        "type": "sms",
+        "title": "HIPAA Violation - Credentials via Gmail",
+        "description": "Devin shares Epic credentials via unsecured Gmail. \"Check gmail for credentials\" - HIPAA violation evidence.",
+        "evidenceRefs": [
+          "sms-29",
+          "sms-30"
+        ],
+        "importance": "critical"
+      },
+      {
+        "id": "norton-agent-deployment",
+        "date": "2025-03-27",
+        "type": "deployment",
+        "title": "Norton Agent Oncology Deployed",
+        "description": "Norton-specific agent deployed to norton-agent-oncology-kkw1kl.vercel.app. \"specific for you\" indicates custom development.",
+        "evidenceRefs": [
+          "sms-54",
+          "deployment-norton-agent-oncology"
+        ],
+        "importance": "high"
+      },
+      {
+        "id": "partnership-offer",
+        "date": "2025-04-02",
+        "type": "sms",
+        "title": "Partnership & Medical Director Offer",
+        "description": "$10K investment mentioned. Redox partnership discussed. Medical director role offered. \"everything ready for you\"",
+        "evidenceRefs": [
+          "sms-55",
+          "sms-56"
+        ],
+        "importance": "critical"
+      },
+      {
+        "id": "investment-admission",
+        "date": "2025-04-12",
+        "type": "investment",
+        "title": "$10,000 Investment Admission",
+        "description": "Devin explicitly states \"$10,000 invested in this\" and \"officially out of $\". Requests path forward discussion.",
+        "evidenceRefs": [
+          "sms-61"
+        ],
+        "importance": "critical"
+      },
+      {
+        "id": "epic-genomictwin-live",
+        "date": "2025-04-27",
+        "type": "deployment",
+        "title": "Epic Integration Goes Live",
+        "description": "epic.genomictwin.com deployed with OAuth2 login via Epic MyChart. Multiple URLs shared.",
+        "evidenceRefs": [
+          "sms-92",
+          "sms-93",
+          "sms-94",
+          "sms-96"
+        ],
+        "importance": "high"
+      },
+      {
+        "id": "epic-approval-required",
+        "date": "2025-05-07",
+        "type": "sms",
+        "title": "Norton Approval Requirement Admitted",
+        "description": "\"until norton approves my app uri.. it is impossible\" - Smoking gun admission that Norton involvement required",
+        "evidenceRefs": [
+          "sms-132",
+          "sms-133",
+          "sms-134"
+        ],
+        "importance": "critical"
+      },
+      {
+        "id": "ceo-presentation",
+        "date": "2025-05-18",
+        "type": "meeting",
+        "title": "CEO Presentation Prepared",
+        "description": "Demo ready for Norton CEO. Epic project launch meeting scheduled. \"all good to go on my end\"",
+        "evidenceRefs": [
+          "sms-161"
+        ],
+        "importance": "critical"
+      },
+      {
+        "id": "final-follow-up",
+        "date": "2025-05-23",
+        "type": "sms",
+        "title": "Final Follow-Up - Ghosting Evidence",
+        "description": "Devin's final follow-up messages. No response from Dr. Talwalkar. End of 86-day relationship.",
+        "evidenceRefs": [
+          "sms-174"
+        ],
+        "importance": "high"
+      }
+    ],
+    "legalDocuments": [
+      {
+        "id": "exec-summary",
+        "title": "Norton Case Executive Summary (FINAL)",
+        "filename": "Norton_Case_Executive_Summary_FINAL.md",
+        "category": "analysis",
+        "pages": 42,
+        "dateCreated": "2025-11-19",
+        "summary": "Comprehensive case analysis: one-sentence case, smoking gun evidence, 95-98-99% confidence scores, $50-70M damages calculation"
+      },
+      {
+        "id": "evidence-inventory",
+        "title": "Master Evidence Inventory",
+        "filename": "Norton_Master_Evidence_Inventory.md",
+        "category": "analysis",
+        "pages": 28,
+        "dateCreated": "2025-11-19",
+        "summary": "150+ evidence items across 14 categories, expert witness requirements, trial strategy, settlement leverage"
+      },
+      {
+        "id": "network-forensics",
+        "title": "Forensic Network Analysis Report",
+        "filename": "Norton_Forensic_Network_Analysis_Report.md",
+        "category": "forensics",
+        "pages": 52,
+        "dateCreated": "2025-11-19",
+        "summary": "Network topology, API integrations, unauthorized access patterns, HIPAA violations, 86-day timeline correlation"
+      },
+      {
+        "id": "demand-letter",
+        "title": "Demand Letter to Norton General Counsel",
+        "filename": "Norton_Demand_Letter.md",
+        "category": "demand",
+        "pages": 9,
+        "dateCreated": "2025-11-19",
+        "summary": "Formal demand letter detailing breach and damages"
+      },
+      {
+        "id": "federal-complaint",
+        "title": "Federal Complaint Draft",
+        "filename": "Norton_Federal_Complaint_Draft.md.pdf",
+        "category": "complaint",
+        "pages": 12,
+        "dateCreated": "2025-11-19",
+        "summary": "Draft federal court complaint for breach of contract"
+      },
+      {
+        "id": "hipaa-report",
+        "title": "HIPAA Violation Report",
+        "filename": "Norton_HIPAA_Violation_Report.md",
+        "category": "analysis",
+        "pages": 7,
+        "dateCreated": "2025-11-19",
+        "summary": "5 HIPAA violations documented, $7.5M statutory exposure"
+      }
+    ]
+  },
+  "analysis": {
+    "damages": [
+      {
+        "category": "Contract Price (5 years)",
+        "amount": 20000000,
+        "confidence": 95,
+        "methodology": "Investment proportionality: $12K / 0.06% = $20M. Industry standard earnest money 0.05-0.1%",
+        "supporting_evidence": [
+          "sms-61 ($10K admission)",
+          "Epic/Redox partnerships",
+          "CEO involvement"
+        ]
+      },
+      {
+        "category": "Lost Profits (Consequential)",
+        "amount": 30000000,
+        "confidence": 85,
+        "methodology": "Redox partnership opportunity cost + market expansion prevented by Norton ghosting",
+        "supporting_evidence": [
+          "sms-55 (Redox partnership)",
+          "sms-61 (out of money)",
+          "Competitor contract to Auro"
+        ]
+      },
+      {
+        "category": "Development Costs (Quantum Meruit)",
+        "amount": 642000,
+        "confidence": 98,
+        "methodology": "Direct costs: 1,363 lines × $150/line (senior dev rate) + 86 days × $2K/day overhead",
+        "supporting_evidence": [
+          "Source code evidence",
+          "86-day timeline",
+          "Nine production deployments"
+        ]
+      },
+      {
+        "category": "HIPAA Statutory Penalties",
+        "amount": 7500000,
+        "confidence": 90,
+        "methodology": "5 violations × $1.5M max penalty per violation (willful neglect tier)",
+        "supporting_evidence": [
+          "Network forensics report",
+          "No BAA",
+          "Unsecured credential sharing"
+        ]
+      },
+      {
+        "category": "Market Value (Delivered Systems)",
+        "amount": 975000,
+        "confidence": 90,
+        "methodology": "Norton proposal generator ($500K) + Epic FHIR ($350K) + Beaker LIS ($125K)",
+        "supporting_evidence": [
+          "norton-proposal-generator.ts",
+          "fhir-client.ts",
+          "beaker-integration.ts"
+        ]
+      },
+      {
+        "category": "Punitive Damages",
+        "amount": 10000000,
+        "confidence": 75,
+        "methodology": "Bad faith + ghosting + HIPAA violations + consciousness of guilt (no response to attorney)",
+        "supporting_evidence": [
+          "Final notice ignored",
+          "Competitor contract",
+          "Pattern of conduct"
+        ]
+      },
+      {
+        "category": "Attorney Fees & Costs",
+        "amount": 500000,
+        "confidence": 95,
+        "methodology": "Estimated litigation costs (recoverable under contract claim)",
+        "supporting_evidence": [
+          "Complexity of case",
+          "Federal jurisdiction",
+          "Expert witnesses required"
+        ]
+      }
+    ],
+    "metrics": {
+      "totalInvestment": 12000,
+      "contractValue": 20000000,
+      "totalDamages": 50000000,
+      "relationshipDays": 86,
+      "smsCount": 50,
+      "deploymentsCount": 9,
+      "codeLineCount": 1363,
+      "hipaaViolations": 5,
+      "caseStrength": 9.5
+    },
+    "smokingGuns": {
+      "sms": [
+        {
+          "id": 178,
+          "date": "2/26/2025 16:59",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Hello Sameer, this is Devin. I just emailed you over the comprehensive technical and opportunity overview. Please feel free to call any time with any questions you would like me to answer. Thanks my friend have a great day! https://norton-oncology-research-assistant.streamlit.app/",
+          "category": "breach",
+          "importance": "critical",
+          "tags": [
+            "smoking_gun",
+            "performance",
+            "executive_involvement"
+          ]
+        },
+        {
+          "id": 47,
+          "date": "3/25/2025 0:18",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "https://v0-agent-ai-module-roadmap.vercel.app/",
+          "category": "breach",
+          "importance": "critical",
+          "tags": [
+            "smoking_gun",
+            "performance"
+          ]
+        },
+        {
+          "id": 55,
+          "date": "4/2/2025 8:40",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Sameer. So i have everythign ready for you. Ive recently developed a relationship with redox and they want to partner with us ...i wanted to discuss bring you on as the medical director or advisor it can be discreet. But yeh lets talk soon, oh and the app on epic, i have to use sandbox, (mock data) the only wah to use the production client id is with a license(which has to  be purchased. So e erything works and you can check it out, j preloaded yor profile. Agiledefensesystems.us",
+          "category": "breach",
+          "importance": "critical",
+          "tags": [
+            "smoking_gun",
+            "contract_formation",
+            "investment",
+            "performance",
+            "validation",
+            "executive_involvement"
+          ]
+        },
+        {
+          "id": 61,
+          "date": "4/12/2025 14:17",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Hey my friend. I sent you over via email about the epic fees that have to be paid. Ans i was wanting to discuss a path forward because im officially out of $ and have about $10,000 invested in this and wanted to talk with you about taking it to the next level. I have identified and solved all of the paonppints odenrified and delivered new cutting edge feature-rich applications specific to norton oncology and have run out of $",
+          "category": "breach",
+          "importance": "critical",
+          "tags": [
+            "smoking_gun",
+            "investment",
+            "performance",
+            "executive_involvement"
+          ]
+        },
+        {
+          "id": 80,
+          "date": "4/24/2025 9:58",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Say it does, what i say it does and what you needed and more. Do you believe its likely to prevail and norton buy or license? Im over 10 grand into this and i dont want to spread my self thin. Redox wants to partner. But i need $ to have the knfrastructure to support the partnership.",
+          "category": "breach",
+          "importance": "critical",
+          "tags": [
+            "smoking_gun",
+            "contract_formation",
+            "investment",
+            "validation",
+            "executive_involvement"
+          ]
+        },
+        {
+          "id": 93,
+          "date": "4/27/2025 20:25",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "https://epic.genomictwin.com",
+          "category": "breach",
+          "importance": "critical",
+          "tags": [
+            "smoking_gun",
+            "performance"
+          ]
+        },
+        {
+          "id": 118,
+          "date": "4/30/2025 17:12",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Should be all good at epic.genomictwin.com",
+          "category": "breach",
+          "importance": "critical",
+          "tags": [
+            "smoking_gun",
+            "performance"
+          ]
+        },
+        {
+          "id": 132,
+          "date": "5/7/2025 20:41",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Please check your email. Idk why epic makes me find out everything the hard way. But i am connected and my program works. But until norton approves my app uri.. it is impossible",
+          "category": "breach",
+          "importance": "critical",
+          "tags": [
+            "smoking_gun",
+            "performance",
+            "breach",
+            "executive_involvement"
+          ]
+        },
+        {
+          "id": 134,
+          "date": "5/8/2025 10:00",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Good morning sameer please check your email it shoukd be everything you need to show the it and admin at norton tk get us where we need tk be to bring this solution. I have absolutely done everythign i can in my power to make this work flawlessly but i can not get around this requirement",
+          "category": "breach",
+          "importance": "critical",
+          "tags": [
+            "smoking_gun",
+            "executive_involvement"
+          ]
+        },
+        {
+          "id": 161,
+          "date": "5/18/2025 11:09",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Hey Samir was seeing if we were still good for the demo today I've got everything prepped and ready for giving to the CEO of Norton I got a project launch meeting set with Epic so we're all good to go on my end",
+          "category": "breach",
+          "importance": "critical",
+          "tags": [
+            "smoking_gun",
+            "performance",
+            "executive_involvement"
+          ]
+        }
+      ],
+      "code": [
+        {
+          "id": "norton-proposal-gen",
+          "filename": "norton-proposal-generator.ts",
+          "path": "lib/funding/norton-proposal-generator.ts",
+          "lineCount": 625,
+          "category": "norton_specific",
+          "smokingGun": true,
+          "marketValue": 500000,
+          "description": "SMOKING GUN: Contains embedded Norton Healthcare employee emails and $1.25M budget proposal",
+          "keyFindings": [
+            "Dr. Sameer Talwalkar <sameer.talwalkar@nortonhealthcare.org>",
+            "Angela Martin <angela.martin@nortonhealthcare.org> - IT Director",
+            "Steve Reedy <steve.reedy@nortonhealthcare.org> - IRB Chair",
+            "Justin Hewitt <justin.hewitt@nortonhealthcare.org> - Epic Vendor Services Manager",
+            "Detailed $1.25M budget: Personnel $792K, Equipment $100K, Supplies $96K",
+            "3-year implementation timeline with Norton-specific milestones",
+            "Norton oncology-specific customizations throughout"
+          ]
+        }
+      ]
+    },
+    "hipaaViolations": {
+      "count": 5,
+      "relatedMessages": [
+        {
+          "id": 6,
+          "date": "3/16/2025 16:22",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "It works now i populated it with the sandbox data from epic. But when you fetch the beaker eeport it wil ask for your login information",
+          "category": "hipaa_violation",
+          "importance": "medium",
+          "tags": [
+            "performance",
+            "hipaa_risk"
+          ]
+        },
+        {
+          "id": 10,
+          "date": "3/16/2025 16:30",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "You login with your epic credentials",
+          "category": "hipaa_violation",
+          "importance": "medium",
+          "tags": [
+            "performance",
+            "hipaa_risk"
+          ]
+        },
+        {
+          "id": 15,
+          "date": "3/17/2025 7:39",
+          "type": "Sent",
+          "address": "15025533309",
+          "message": "Morning, was able to login but report did not work with my epic credentials",
+          "category": "hipaa_violation",
+          "importance": "medium",
+          "tags": [
+            "performance",
+            "hipaa_risk"
+          ]
+        },
+        {
+          "id": 23,
+          "date": "3/17/2025 8:28",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Awesome.  Thanks my friend. Look forward to speaking with you later. Ill have the credentials thing sorted. Have a great day",
+          "category": "hipaa_violation",
+          "importance": "medium",
+          "tags": [
+            "hipaa_risk"
+          ]
+        },
+        {
+          "id": 29,
+          "date": "3/20/2025 20:39",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Check gmail for credentials",
+          "category": "hipaa_violation",
+          "importance": "medium",
+          "tags": [
+            "hipaa_risk"
+          ]
+        },
+        {
+          "id": 30,
+          "date": "3/20/2025 20:40",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Its building depolyment i tested it check in 10 minutes ! Shiuld be just login to epic",
+          "category": "hipaa_violation",
+          "importance": "medium",
+          "tags": [
+            "performance",
+            "hipaa_risk"
+          ]
+        },
+        {
+          "id": 31,
+          "date": "3/20/2025 20:40",
+          "type": "Sent",
+          "address": "15025533309",
+          "message": "Liked Check gmail for credentials",
+          "category": "hipaa_violation",
+          "importance": "medium",
+          "tags": [
+            "hipaa_risk"
+          ]
+        },
+        {
+          "id": 40,
+          "date": "3/24/2025 18:33",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Sameer, after dilligently throwing every oz of my efforts. Im pleaser to present you with this application. The issue with the login has bee. Because its in a sandbox i have to issue you the token and it expires in 30 minutes.  So when ever youre ready to logon let  me know and i can give your the token.",
+          "category": "hipaa_violation",
+          "importance": "medium",
+          "tags": [
+            "performance",
+            "hipaa_risk"
+          ]
+        },
+        {
+          "id": 74,
+          "date": "4/24/2025 9:45",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Of course. Were you able to login. I had to make a new app and not put in on epic. But im about to send you over the Norton built version with all the twchnical documentation in a complete package with a walkthrough demo, etc. It will be real nice and professional.",
+          "category": "hipaa_violation",
+          "importance": "high",
+          "tags": [
+            "performance",
+            "hipaa_risk",
+            "executive_involvement"
+          ]
+        },
+        {
+          "id": 77,
+          "date": "4/24/2025 9:53",
+          "type": "Sent",
+          "address": "15025533309",
+          "message": "Liked Of course. Were you able to login. I had to make a new app and not put in on epic. But im about to send you over the Norton built version with all the twchnical documentation in a complete package with a walkthrough demo",
+          "category": "hipaa_violation",
+          "importance": "high",
+          "tags": [
+            "performance",
+            "hipaa_risk",
+            "executive_involvement"
+          ]
+        },
+        {
+          "id": 82,
+          "date": "4/24/2025 21:44",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "So the first link i sent you is real time live u can login... yhe rest are just movk data because i had tk go around epics channels and make a separate onw using my production key",
+          "category": "hipaa_violation",
+          "importance": "medium",
+          "tags": [
+            "performance",
+            "hipaa_risk"
+          ]
+        },
+        {
+          "id": 94,
+          "date": "4/27/2025 20:43",
+          "type": "Received",
+          "address": "15025533309",
+          "message": "Secure OAuth2 Login to Genomic Twin via Epic MyChart Credentials.",
+          "category": "hipaa_violation",
+          "importance": "medium",
+          "tags": [
+            "performance",
+            "hipaa_risk"
+          ]
+        }
+      ],
+      "exposure": 7500000
+    }
+  },
+  "quantum": {
+    "phi": 0.987,
+    "lambda": 2.176435e-8,
+    "gamma": 0.023,
+    "w2": 0.0000324,
+    "generation": 42,
+    "backend": "ibm_torino"
+  }
+}

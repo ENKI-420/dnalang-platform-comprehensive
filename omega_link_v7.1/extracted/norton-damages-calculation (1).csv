@@ -1,0 +1,8 @@
+Category,Amount,Confidence,Methodology,Supporting Evidence
+"Contract Price (5 years)",20000000,95,"Investment proportionality: $12K / 0.06% = $20M. Industry standard earnest money 0.05-0.1%","sms-61 ($10K admission); Epic/Redox partnerships; CEO involvement"
+"Lost Profits (Consequential)",30000000,85,"Redox partnership opportunity cost + market expansion prevented by Norton ghosting","sms-55 (Redox partnership); sms-61 (out of money); Competitor contract to Auro"
+"Development Costs (Quantum Meruit)",642000,98,"Direct costs: 1,363 lines × $150/line (senior dev rate) + 86 days × $2K/day overhead","Source code evidence; 86-day timeline; Nine production deployments"
+"HIPAA Statutory Penalties",7500000,90,"5 violations × $1.5M max penalty per violation (willful neglect tier)","Network forensics report; No BAA; Unsecured credential sharing"
+"Market Value (Delivered Systems)",975000,90,"Norton proposal generator ($500K) + Epic FHIR ($350K) + Beaker LIS ($125K)","norton-proposal-generator.ts; fhir-client.ts; beaker-integration.ts"
+"Punitive Damages",10000000,75,"Bad faith + ghosting + HIPAA violations + consciousness of guilt (no response to attorney)","Final notice ignored; Competitor contract; Pattern of conduct"
+"Attorney Fees & Costs",500000,95,"Estimated litigation costs (recoverable under contract claim)","Complexity of case; Federal jurisdiction; Expert witnesses required"

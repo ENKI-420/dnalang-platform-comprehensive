@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"isBackground": false,
+			"label": "Install Package in Development Mode",
+			"type": "shell",
+			"problemMatcher": [],
+			"command": "source .venv/bin/activate && pip install -e .",
+			"group": "build"
+		}
+	]
+}

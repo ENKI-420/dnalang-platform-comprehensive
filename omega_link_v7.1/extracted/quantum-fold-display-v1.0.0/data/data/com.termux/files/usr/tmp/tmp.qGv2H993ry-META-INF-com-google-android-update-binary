@@ -1,0 +1,38 @@
+#!/sbin/sh
+# Magisk Module Installer Stub
+
+#########################
+# Magisk Module Installer
+#########################
+
+ZIPFILE="$3"
+OUTFD="$1"
+
+# Detect Magisk version
+MAGISK_VER_CODE=$(magisk -V 2>/dev/null || echo 0)
+
+if [ "$MAGISK_VER_CODE" -lt 25000 ]; then
+    echo "! Magisk version 25.0+ required"
+    echo "! Detected: $MAGISK_VER_CODE"
+    exit 1
+fi
+
+# Load Magisk busybox
+export PATH=/data/adb/magisk:$PATH
+
+# Load utility functions
+. /data/adb/magisk/util_functions.sh
+
+# Extract and run install script
+setup_flashable
+mount_partitions
+api_level_arch_detect
+
+ui_print "- Extracting module files"
+unzip -o "$ZIPFILE" 'install.sh' -d $TMPDIR >&2
+. $TMPDIR/install.sh
+
+# Cleanup
+cleanup
+rm -rf $TMPDIR
+exit 0
